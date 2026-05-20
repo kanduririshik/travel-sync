@@ -1,0 +1,8 @@
+/* PlaceCard styles */
+.place-card {
+  transition: transform 0.2s ease;
+}
+
+.place-card:hover {
+  transform: translateY(-4px);
+}

@@ -1,0 +1,27 @@
+.hotel-card {
+  transition: transform 0.2s ease;
+}
+
+.hotel-card:hover {
+  transform: translateY(-4px);
+}
+
+.hotel-card-body {
+  display: flex;
+  flex-direction: column;
+  height: calc(100% - 200px);
+  justify-content: space-between;
+}
+
+.hotel-destination {
+  margin: 4px 0;
+}
+
+.hotel-tag-list {
+  margin-top: 12px;
+}
+
+.hotel-save-btn {
+  margin-top: 16px;
+  width: 100%;
+}

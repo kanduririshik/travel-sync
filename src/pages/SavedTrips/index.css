@@ -1,0 +1,31 @@
+.saved-list {
+  display: grid;
+  gap: 18px;
+}
+
+.saved-trip {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 20px;
+  padding: 18px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.saved-trip img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+@media (max-width: 640px) {
+  .saved-trip {
+    grid-template-columns: 1fr;
+  }
+
+  .saved-trip img {
+    height: 210px;
+  }
+}

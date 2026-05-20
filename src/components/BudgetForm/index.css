@@ -1,0 +1,27 @@
+.budget-form {
+  display: grid;
+  gap: 16px;
+}
+
+.budget-form label {
+  display: grid;
+  gap: 8px;
+  color: var(--deep);
+  font-weight: 700;
+}
+
+.budget-form input {
+  width: 100%;
+  min-height: 46px;
+  padding: 12px 14px;
+  border: 1px solid #c8d8e3;
+  border-radius: 8px;
+  outline: none;
+  background: var(--white);
+}
+
+.budget-form input:focus,
+.budget-form input.input-filled {
+  border-color: var(--green);
+  box-shadow: 0 0 0 4px rgba(15, 159, 143, 0.12);
+}

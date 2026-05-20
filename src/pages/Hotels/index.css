@@ -1,0 +1,20 @@
+.toolbar select {
+  width: 180px;
+  min-height: 46px;
+  padding: 12px 14px;
+  border: 1px solid #c8d8e3;
+  border-radius: 8px;
+  outline: none;
+  background: var(--white);
+}
+
+.toolbar select:focus {
+  border-color: var(--green);
+  box-shadow: 0 0 0 4px rgba(15, 159, 143, 0.12);
+}
+
+@media (max-width: 640px) {
+  .toolbar select {
+    width: 100%;
+  }
+}
