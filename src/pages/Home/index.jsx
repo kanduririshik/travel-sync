@@ -3,7 +3,7 @@ import "./index.css";
 
 function Home() {
   return (
-    <section>
+    <div className="page-wrapper page-home">
       <div className="hero">
         <div className="hero-content">
           <p className="eyebrow">Seamless travel planning</p>
@@ -24,7 +24,7 @@ function Home() {
       </div>
 
       <div className="section quote-banner">
-        <div className="quote-card">
+        <div className="quote-card glass-container">
           <p className="quote-text">
             “TravelSync — Explore the world smarter, cheaper, and unforgettable one
             journey at a time.”
@@ -58,7 +58,7 @@ function Home() {
           </article>
         </div>
       </div>
-    </section>
+    </div>
   );
 }
 

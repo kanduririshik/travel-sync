@@ -1,9 +1,12 @@
 import { useState } from "react";
+import { useLocation } from "react-router-dom";
 import "./index.css";
 
 function BudgetForm({ onCalculate }) {
-  const [destination, setDestination] = useState("");
-  const [totalBudget, setTotalBudget] = useState("");
+  const location = useLocation();
+  const stateValues = location.state || {};
+  const [destination, setDestination] = useState(stateValues.destination || "");
+  const [totalBudget, setTotalBudget] = useState(stateValues.budget || "");
   const [days, setDays] = useState("");
   const [formError, setFormError] = useState("");
 

@@ -21,9 +21,9 @@ function HotelCard({ hotel }) {
 
   return (
     <article className="card hotel-card">
-      <img src={hotel.image} alt={hotel.name} className="card-image" />
-      <div className="card-body hotel-card-body">
-        <div>
+      <img src={hotel.image} alt={hotel.name} className="hotel-card-image" />
+      <div className="hotel-card-body">
+        <div className="hotel-card-content">
           <div className="card-topline">
             <span className={`budget-chip budget-${hotel.budgetLevel}`}>
               {hotel.budgetLevel}
@@ -32,7 +32,7 @@ function HotelCard({ hotel }) {
           </div>
           <h3>{hotel.name}</h3>
           <p className="muted hotel-destination">{hotel.destination}</p>
-          <p className="cost">INR {hotel.pricePerNight} per night</p>
+          <p className="hotel-cost">INR {hotel.pricePerNight} per night</p>
           <ul className="tag-list hotel-tag-list">
             {hotel.facilities.map(function renderFacility(facility) {
               return <li key={facility}>{facility}</li>;
@@ -40,7 +40,7 @@ function HotelCard({ hotel }) {
           </ul>
         </div>
         <button
-          className="btn btn-outline hotel-save-btn"
+          className="btn hotel-save-btn"
           onClick={handleSaveHotel}
         >
           Save Hotel

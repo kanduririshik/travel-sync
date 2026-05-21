@@ -42,51 +42,53 @@ function Hotels() {
   });
 
   return (
-    <section className="section">
-      <div className="page-heading">
-        <p className="eyebrow dark">Hotel Finder</p>
-        <h1>Compare stays for your route</h1>
-        <p>Use search and budget filters to find simple dummy hotel options.</p>
-      </div>
-
-      <div className="toolbar">
-        <SearchBar
-          searchText={searchText}
-          onSearchChange={setSearchText}
-          placeholder="Search by hotel or destination"
-        />
-        <select
-          value={budgetFilter}
-          onChange={(event) => setBudgetFilter(event.target.value)}
-        >
-          <option value="all">All Budgets</option>
-          <option value="low">Low</option>
-          <option value="medium">Medium</option>
-          <option value="high">High</option>
-        </select>
-      </div>
-
-      {loading && (
-        <div className="loader">
-          <ClipLoader color="#0f9f8f" size={44} />
-          <p>Loading hotels...</p>
+    <div className="page-wrapper page-hotels">
+      <section className="section glass-container">
+        <div className="page-heading">
+          <p className="eyebrow dark">Hotel Finder</p>
+          <h1>Compare stays for your route</h1>
+          <p>Use search and budget filters to find simple dummy hotel options.</p>
         </div>
-      )}
 
-      {!loading && error && <p className="error-box">{error}</p>}
-
-      {!loading && !error && filteredHotels.length === 0 && (
-        <p className="empty-state">No hotels match your filters.</p>
-      )}
-
-      {!loading && !error && filteredHotels.length > 0 && (
-        <div className="card-grid">
-          {filteredHotels.map(function renderHotel(hotel) {
-            return <HotelCard key={hotel.id} hotel={hotel} />;
-          })}
+        <div className="toolbar">
+          <SearchBar
+            searchText={searchText}
+            onSearchChange={setSearchText}
+            placeholder="Search by hotel or destination"
+          />
+          <select
+            value={budgetFilter}
+            onChange={(event) => setBudgetFilter(event.target.value)}
+          >
+            <option value="all">All Budgets</option>
+            <option value="low">Low</option>
+            <option value="medium">Medium</option>
+            <option value="high">High</option>
+          </select>
         </div>
-      )}
-    </section>
+
+        {loading && (
+          <div className="loader">
+            <ClipLoader color="#0f9f8f" size={44} />
+            <p>Loading hotels...</p>
+          </div>
+        )}
+
+        {!loading && error && <p className="error-box">{error}</p>}
+
+        {!loading && !error && filteredHotels.length === 0 && (
+          <p className="empty-state">No hotels match your filters.</p>
+        )}
+
+        {!loading && !error && filteredHotels.length > 0 && (
+          <div className="card-grid">
+            {filteredHotels.map(function renderHotel(hotel) {
+              return <HotelCard key={hotel.id} hotel={hotel} />;
+            })}
+          </div>
+        )}
+      </section>
+    </div>
   );
 }
 

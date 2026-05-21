@@ -182,7 +182,13 @@ const activities = [
     duration: "3 hours",
     image:
       "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=900&q=80",
-    description: "Dive into vibrant reefs with expert instructors and premium gear."
+    description: "Dive into vibrant reefs with expert instructors and premium gear.",
+    difficulty: "Moderate",
+    bestTime: "November to April",
+    highlights: ["Expert Guides", "Underwater Photos", "Safety Equipment", "Coral Reefs"],
+    detailedDescription: "Experience the ultimate underwater adventure in Andaman's pristine waters. You'll dive alongside majestic sea turtles, explore vibrant coral gardens, and swim through schools of exotic tropical fish, all under the close supervision of PADI-certified professionals.",
+    safetyInfo: "PADI certified guide accompaniment, mandatory medical self-declaration, life jackets for surface intervals, pre-dive safety briefing.",
+    includedFeatures: ["Scuba Gear Rental", "Underwater Video/Photos", "Boat Transfer to Reef", "Light Snacks & Drinking Water"]
   },
   {
     id: "activity-jaipur-food",
@@ -193,7 +199,13 @@ const activities = [
     duration: "2 hours",
     image:
       "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=900&q=80",
-    description: "Taste kachori, lassi, sweets, and local snacks in old city lanes."
+    description: "Taste kachori, lassi, sweets, and local snacks in old city lanes.",
+    difficulty: "Easy",
+    bestTime: "October to March",
+    highlights: ["Sample 6+ heritage street foods", "Walk through historic bazaars", "Learn about Rajasthani spices", "Visit a century-old sweet shop"],
+    detailedDescription: "Embark on a culinary journey through the pink city's bustling streets. Guided by a local expert, you'll sample Jaipur's most iconic sweet and savory treats, including freshly-fried Pyaaz Kachoris, creamy Lassies in clay cups, and traditional royal desserts.",
+    safetyInfo: "Bottled mineral water provided, hygiene-vetted street vendors, walking in pedestrian-friendly zones, alert guide for traffic.",
+    includedFeatures: ["Local Food Historian Guide", "6+ Food & Drink Tastings", "Mineral Water", "Digital Recipe Sheet"]
   },
   {
     id: "activity-manali-trek",
@@ -204,7 +216,13 @@ const activities = [
     duration: "1 day",
     image:
       "https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=900&q=80",
-    description: "Trek through pine forests and scenic hill trails with local guides."
+    description: "Trek through pine forests and scenic hill trails with local guides.",
+    difficulty: "Challenging",
+    bestTime: "April to June, September to November",
+    highlights: ["Mountain Views", "Local Guide", "Adventure Trail", "Camping"],
+    detailedDescription: "Trek along the scenic ridges of Manali's surrounding mountains. Breathe in the crisp, alpine air as you walk through dense cedar and pine forests, finally emerging at a spectacular viewpoint offering 360-degree views of snow-capped peaks.",
+    safetyInfo: "First-aid kit equipped guide, sturdy hiking shoes required, weather updates checked hourly, emergency evacuation plan.",
+    includedFeatures: ["Experienced Mountain Guide", "Packed Hot Lunch & Energy Bars", "Trekking Poles (on request)", "Permit Fees Included"]
   },
   {
     id: "activity-goa-kayak",
@@ -215,7 +233,13 @@ const activities = [
     duration: "2 hours",
     image:
       "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80",
-    description: "Paddle through calm water routes near mangroves and villages."
+    description: "Paddle through calm water routes near mangroves and villages.",
+    difficulty: "Easy",
+    bestTime: "October to May",
+    highlights: ["Paddle through mangrove tunnels", "Bird watching opportunities", "Premium sit-on-top kayaks", "Safety boat companion"],
+    detailedDescription: "Navigate the tranquil backwaters and winding mangrove canals of Goa. This peaceful guided paddling experience lets you escape the crowded beaches to discover local bird species, serene traditional fishing villages, and lush tropical flora.",
+    safetyInfo: "Mandatory life jacket at all times, backup rescue boat active, sun protective gear recommended, basic swimming capability preferred.",
+    includedFeatures: ["Premium Single/Tandem Kayak", "Life Jacket & Dry Bag", "Experienced Kayaking Guide", "Refreshments & Coconut Water"]
   },
   {
     id: "activity-varanasi-boat",
@@ -226,7 +250,13 @@ const activities = [
     duration: "1 hour",
     image:
       "https://images.unsplash.com/photo-1627894483216-2138af692e32?auto=format&fit=crop&w=900&q=80",
-    description: "Watch sunrise over the ghats with a local guide explaining the city."
+    description: "Watch sunrise over the ghats with a local guide explaining the city.",
+    difficulty: "Easy",
+    bestTime: "October to March",
+    highlights: ["Witness morning Ganga Aarti", "Scenic sunrise photography", "Historical commentary by local guide", "Floating flower clay lamps"],
+    detailedDescription: "Watch the ancient city of Varanasi wake up from the best vantage point possible—the holy Ganges River. Experience the serene morning mist, see the soft golden light reflect on the majestic stone ghats, and witness daily spiritual rituals.",
+    safetyInfo: "Strict capacity limits per boat, life jackets available onboard, early morning temperatures are low (carry light layers).",
+    includedFeatures: ["1-Hour Boat Ride", "Professional Storyteller Guide", "Traditional Flower Offering", "Hot Masala Chai"]
   },
   {
     id: "activity-kerala-cooking",
@@ -237,7 +267,13 @@ const activities = [
     duration: "3 hours",
     image:
       "https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=900&q=80",
-    description: "Learn simple local recipes using coconut, spices, rice, and vegetables."
+    description: "Learn simple local recipes using coconut, spices, rice, and vegetables.",
+    difficulty: "Easy",
+    bestTime: "All year round",
+    highlights: ["Hands-on culinary session", "Learn traditional spice blending", "Complimentary spice kit", "Eat the prepared feast"],
+    detailedDescription: "Discover the secrets of Keralan home cooking in a charming riverside kitchen. Guided by a local home chef, you will master the art of using fresh coconut, curry leaves, and local spices to prepare a delicious multi-course traditional meal served on a banana leaf.",
+    safetyInfo: "Kitchen safety guidelines explained, allergen-friendly alternatives available, clean sanitized workstation for every participant.",
+    includedFeatures: ["Hands-on Cooking with Home Chef", "All Ingredients & Aprons", "3-Course Lunch Feast", "Take-home Recipe Booklet"]
   }
 ];
 

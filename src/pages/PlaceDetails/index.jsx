@@ -50,58 +50,60 @@ function PlaceDetails() {
   }
 
   return (
-    <section className="section">
-      {loading && (
-        <div className="loader">
-          <ClipLoader color="#0f9f8f" size={44} />
-          <p>Loading place details...</p>
-        </div>
-      )}
-
-      {!loading && error && (
-        <div className="empty-state">
-          <p>{error}</p>
-          <Link className="btn btn-primary" to="/explore">
-            Back to Explore
-          </Link>
-        </div>
-      )}
-
-      {!loading && !error && place && (
-        <article className="details-layout">
-          <img src={place.image} alt={place.name} className="details-image" />
-          <div className="details-content">
-            <p className="eyebrow dark">{place.category}</p>
-            <h1>{place.name}</h1>
-            <p className="muted">
-              {place.city}, {place.country}
-            </p>
-            <p>{place.description}</p>
-            <div className="details-facts">
-              <span>Rating {place.rating}</span>
-              <span>Best time: {place.bestTime}</span>
-              <span>Estimated cost: INR {place.estimatedCost}</span>
-            </div>
-
-            <h2>Highlights</h2>
-            <ul className="highlight-list">
-              {place.highlights.map(function renderHighlight(highlight) {
-                return <li key={highlight}>{highlight}</li>;
-              })}
-            </ul>
-
-            <div className="card-actions" style={{ marginTop: "24px" }}>
-              <button className="btn btn-primary" onClick={handleSave}>
-                Save Destination
-              </button>
-              <Link className="btn btn-outline" to="/budget-planner">
-                Plan Budget
-              </Link>
-            </div>
+    <div className="page-wrapper page-placedetails">
+      <section className="section glass-container">
+        {loading && (
+          <div className="loader">
+            <ClipLoader color="#0f9f8f" size={44} />
+            <p>Loading place details...</p>
           </div>
-        </article>
-      )}
-    </section>
+        )}
+
+        {!loading && error && (
+          <div className="empty-state">
+            <p>{error}</p>
+            <Link className="btn btn-primary" to="/explore">
+              Back to Explore
+            </Link>
+          </div>
+        )}
+
+        {!loading && !error && place && (
+          <article className="details-layout">
+            <img src={place.image} alt={place.name} className="details-image" />
+            <div className="details-content">
+              <p className="eyebrow dark">{place.category}</p>
+              <h1>{place.name}</h1>
+              <p className="muted">
+                {place.city}, {place.country}
+              </p>
+              <p>{place.description}</p>
+              <div className="details-facts">
+                <span>Rating {place.rating}</span>
+                <span>Best time: {place.bestTime}</span>
+                <span>Estimated cost: INR {place.estimatedCost}</span>
+              </div>
+
+              <h2>Highlights</h2>
+              <ul className="highlight-list">
+                {place.highlights.map(function renderHighlight(highlight) {
+                  return <li key={highlight}>{highlight}</li>;
+                })}
+              </ul>
+
+              <div className="card-actions" style={{ marginTop: "24px" }}>
+                <button className="btn btn-primary" onClick={handleSave}>
+                  Save Destination
+                </button>
+                <Link className="btn btn-outline" to="/budget-planner">
+                  Plan Budget
+                </Link>
+              </div>
+            </div>
+          </article>
+        )}
+      </section>
+    </div>
   );
 }
 

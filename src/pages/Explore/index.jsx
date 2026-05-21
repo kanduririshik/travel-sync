@@ -59,51 +59,53 @@ function Explore() {
   }
 
   return (
-    <section className="section">
-      <div className="page-heading">
-        <p className="eyebrow dark">Explore Places</p>
-        <h1>Find your next destination</h1>
-        <p>Search tourist places and filter by estimated budget level.</p>
-      </div>
-
-      <div className="toolbar">
-        <SearchBar
-          searchText={searchText}
-          onSearchChange={setSearchText}
-          placeholder="Search by place, city, or category"
-        />
-        <select
-          value={budgetFilter}
-          onChange={(event) => setBudgetFilter(event.target.value)}
-        >
-          <option value="all">All Budgets</option>
-          <option value="low">Low</option>
-          <option value="medium">Medium</option>
-          <option value="high">High</option>
-        </select>
-      </div>
-
-      {loading && (
-        <div className="loader">
-          <ClipLoader color="#0f9f8f" size={44} />
-          <p>Loading tourist places...</p>
+    <div className="page-wrapper page-explore">
+      <section className="section glass-container">
+        <div className="page-heading">
+          <p className="eyebrow dark">Explore Places</p>
+          <h1>Find your next destination</h1>
+          <p>Search tourist places and filter by estimated budget level.</p>
         </div>
-      )}
 
-      {!loading && error && <p className="error-box">{error}</p>}
-
-      {!loading && !error && filteredPlaces.length === 0 && (
-        <p className="empty-state">No results found for your search.</p>
-      )}
-
-      {!loading && !error && filteredPlaces.length > 0 && (
-        <div className="card-grid">
-          {filteredPlaces.map(function renderPlace(place) {
-            return <PlaceCard key={place.id} place={place} onSave={handleSave} />;
-          })}
+        <div className="toolbar">
+          <SearchBar
+            searchText={searchText}
+            onSearchChange={setSearchText}
+            placeholder="Search by place, city, or category"
+          />
+          <select
+            value={budgetFilter}
+            onChange={(event) => setBudgetFilter(event.target.value)}
+          >
+            <option value="all">All Budgets</option>
+            <option value="low">Low</option>
+            <option value="medium">Medium</option>
+            <option value="high">High</option>
+          </select>
         </div>
-      )}
-    </section>
+
+        {loading && (
+          <div className="loader">
+            <ClipLoader color="#0f9f8f" size={44} />
+            <p>Loading tourist places...</p>
+          </div>
+        )}
+
+        {!loading && error && <p className="error-box">{error}</p>}
+
+        {!loading && !error && filteredPlaces.length === 0 && (
+          <p className="empty-state">No results found for your search.</p>
+        )}
+
+        {!loading && !error && filteredPlaces.length > 0 && (
+          <div className="card-grid">
+            {filteredPlaces.map(function renderPlace(place) {
+              return <PlaceCard key={place.id} place={place} onSave={handleSave} />;
+            })}
+          </div>
+        )}
+      </section>
+    </div>
   );
 }
 
